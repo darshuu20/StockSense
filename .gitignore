@@ -1,0 +1,31 @@
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Machine Learning Model (Generated Automatically)
+model.pkl
+
+# Temporary Test Files
+test_prediction.py
+wrong_dataset.csv
+
+# Streamlit Secrets
+.streamlit/secrets.toml
+
+# IDE and Editor Files
+.vscode/
+.idea/
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
